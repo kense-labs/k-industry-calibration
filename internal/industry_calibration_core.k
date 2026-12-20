@@ -1,4 +1,4 @@
-namespace core;
+namespace industry_calibration_core;
 
 import std;
 

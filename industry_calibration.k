@@ -1,7 +1,7 @@
 namespace industry_calibration;
 
 import std;
-import .internal.core;
+import .internal.industry_calibration_core;
 
 struct CalibratedValue {
     ok:        bool = false,
@@ -23,7 +23,7 @@ fn fit_curve(x0: i64, y0: i64, x1: i64, y1: i64, raw: i64) -> CalibratedValue {
     if raw < x0 || raw > x1 {
         return CalibratedValue { ok: false, rc: 2, .. };
     }
-    let eng = core::lerp_int(raw, x0, y0, x1, y1);
+    let eng = industry_calibration_core::lerp_int(raw, x0, y0, x1, y1);
     let slope = ((y1 - y0) * 1000) / (x1 - x0);
     return CalibratedValue { ok: true, rc: 0, eng_value: eng, slope_e3: slope };
 }
