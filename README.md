@@ -1,6 +1,6 @@
 # k-industry-calibration
 
-K1853 · 传感器标定曲线 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1853 · 传感器标定曲线 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 传感器两点线性标定曲线拟合与读数换算，严格校验标定点单调递增 (x0 < x1) 且实测原始值在标定有效域内。
 
@@ -11,7 +11,7 @@ K1853 · 传感器标定曲线 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import industry_calibration;`：
 
 ```sh
-k add kense-labs/k-industry-calibration --version "^0.1.0"
+k add kense-labs/k-industry-calibration --version "^0.1.1"
 k lock
 k audit
 ```
