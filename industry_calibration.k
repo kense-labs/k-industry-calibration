@@ -10,13 +10,13 @@ struct CalibratedValue {
     slope_e3:  i64  = 0,
 }
 
-fn calibration_diagnostic(rc: i64) -> const u8[:] {
+inline fn calibration_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_calibration_points"; }
     return "raw_reading_outside_calibrated_span";
 }
 
-fn fit_curve(x0: i64, y0: i64, x1: i64, y1: i64, raw: i64) -> CalibratedValue {
+inline fn fit_curve(x0: i64, y0: i64, x1: i64, y1: i64, raw: i64) -> CalibratedValue {
     if x0 >= x1 {
         return CalibratedValue { ok: false, rc: 1, .. };
     }
